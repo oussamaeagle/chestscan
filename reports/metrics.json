@@ -1,0 +1,376 @@
+{
+ "dataset": {
+  "train": {
+   "images": 10743,
+   "patients": 3202,
+   "prevalence": {
+    "Anomalie": 0.38117843866348267,
+    "Infiltration": 0.13525086641311646,
+    "Effusion": 0.08070371299982071,
+    "Atelectasis": 0.08749883621931076,
+    "Cardiomegaly": 0.019454527646303177
+   },
+   "positives": {
+    "Anomalie": 4095,
+    "Infiltration": 1453,
+    "Effusion": 867,
+    "Atelectasis": 940,
+    "Cardiomegaly": 209
+   },
+   "ap_fraction": 0.2949827794843154,
+   "images_per_patient": 3.355090568394753
+  },
+  "val": {
+   "images": 1797,
+   "patients": 568,
+   "prevalence": {
+    "Anomalie": 0.32721200585365295,
+    "Infiltration": 0.10628826171159744,
+    "Effusion": 0.058987200260162354,
+    "Atelectasis": 0.06343906372785568,
+    "Cardiomegaly": 0.015025041997432709
+   },
+   "positives": {
+    "Anomalie": 588,
+    "Infiltration": 191,
+    "Effusion": 106,
+    "Atelectasis": 114,
+    "Cardiomegaly": 27
+   },
+   "ap_fraction": 0.2659988870339455,
+   "images_per_patient": 3.163732394366197
+  },
+  "test": {
+   "images": 2459,
+   "patients": 153,
+   "prevalence": {
+    "Anomalie": 0.6356242299079895,
+    "Infiltration": 0.2505083382129669,
+    "Effusion": 0.16632777452468872,
+    "Atelectasis": 0.12037413567304611,
+    "Cardiomegaly": 0.0650670975446701
+   },
+   "positives": {
+    "Anomalie": 1563,
+    "Infiltration": 616,
+    "Effusion": 409,
+    "Atelectasis": 296,
+    "Cardiomegaly": 160
+   },
+   "ap_fraction": 0.5978039853599024,
+   "images_per_patient": 16.0718954248366
+  },
+  "total": {
+   "images": 14999,
+   "patients": 3923
+  },
+  "patient_overlap": {
+   "train_val": 0,
+   "train_test": 0,
+   "val_test": 0
+  }
+ },
+ "results": {
+  "cnn": {
+   "per_label": {
+    "Anomalie": {
+     "roc_auc": 0.5979322331139749,
+     "pr_auc": 0.7024143200639061,
+     "prevalence_test": 0.6356242299079895,
+     "roc_auc_ci95": [
+      0.5549610325172989,
+      0.640099247268053
+     ],
+     "val_roc_auc": 0.6955022703870629,
+     "test_roc_auc_PA": 0.6389863896848138,
+     "test_roc_auc_AP": 0.5943499557321428,
+     "op_youden": {
+      "threshold": 0.5105671882629395,
+      "sensitivity": 0.8221369161868202,
+      "specificity": 0.3046875,
+      "ppv": 0.6734800838574424,
+      "npv": 0.4954627949183303,
+      "tp": 1285,
+      "fp": 623,
+      "tn": 273,
+      "fn": 278
+     },
+     "op_sensitivity": {
+      "threshold": 0.2719314694404602,
+      "sensitivity": 0.9776071657069738,
+      "specificity": 0.052455357142857144,
+      "ppv": 0.6428270929743374,
+      "npv": 0.573170731707317,
+      "tp": 1528,
+      "fp": 849,
+      "tn": 47,
+      "fn": 35
+     }
+    },
+    "Infiltration": {
+     "roc_auc": 0.6134963110682047,
+     "pr_auc": 0.31909362899718174,
+     "prevalence_test": 0.2505083382129669,
+     "roc_auc_ci95": [
+      0.5799092387895207,
+      0.6441815832678822
+     ],
+     "val_roc_auc": 0.6537917364855613,
+     "test_roc_auc_PA": 0.558588322246859,
+     "test_roc_auc_AP": 0.5708660048333536,
+     "op_youden": {
+      "threshold": 0.40113499760627747,
+      "sensitivity": 0.913961038961039,
+      "specificity": 0.1741725447639718,
+      "ppv": 0.27002398081534773,
+      "npv": 0.8582887700534759,
+      "tp": 563,
+      "fp": 1522,
+      "tn": 321,
+      "fn": 53
+     },
+     "op_sensitivity": {
+      "threshold": 0.2528243362903595,
+      "sensitivity": 0.9707792207792207,
+      "specificity": 0.050461204557786216,
+      "ppv": 0.25468483816013626,
+      "npv": 0.8378378378378378,
+      "tp": 598,
+      "fp": 1750,
+      "tn": 93,
+      "fn": 18
+     }
+    },
+    "Effusion": {
+     "roc_auc": 0.7273337706482198,
+     "pr_auc": 0.36458007159259204,
+     "prevalence_test": 0.16632777452468872,
+     "roc_auc_ci95": [
+      0.6741913977534755,
+      0.7793875827007977
+     ],
+     "val_roc_auc": 0.8143389531705032,
+     "test_roc_auc_PA": 0.769369980771406,
+     "test_roc_auc_AP": 0.6883720489358476,
+     "op_youden": {
+      "threshold": 0.4828956723213196,
+      "sensitivity": 0.8875305623471883,
+      "specificity": 0.3907317073170732,
+      "ppv": 0.22518610421836227,
+      "npv": 0.9456906729634003,
+      "tp": 363,
+      "fp": 1249,
+      "tn": 801,
+      "fn": 46
+     },
+     "op_sensitivity": {
+      "threshold": 0.19196030497550964,
+      "sensitivity": 0.960880195599022,
+      "specificity": 0.1375609756097561,
+      "ppv": 0.18186024988431282,
+      "npv": 0.9463087248322147,
+      "tp": 393,
+      "fp": 1768,
+      "tn": 282,
+      "fn": 16
+     }
+    },
+    "Atelectasis": {
+     "roc_auc": 0.6157036023540877,
+     "pr_auc": 0.18562433211636847,
+     "prevalence_test": 0.12037413567304611,
+     "roc_auc_ci95": [
+      0.5740567185846293,
+      0.6580337096253843
+     ],
+     "val_roc_auc": 0.7832452491895217,
+     "test_roc_auc_PA": 0.6517952364024174,
+     "test_roc_auc_AP": 0.6012919896640827,
+     "op_youden": {
+      "threshold": 0.4919278919696808,
+      "sensitivity": 0.6891891891891891,
+      "specificity": 0.44706426259824317,
+      "ppv": 0.1457142857142857,
+      "npv": 0.9131255901794145,
+      "tp": 204,
+      "fp": 1196,
+      "tn": 967,
+      "fn": 92
+     },
+     "op_sensitivity": {
+      "threshold": 0.2649780213832855,
+      "sensitivity": 0.9087837837837838,
+      "specificity": 0.17383263985205732,
+      "ppv": 0.1308365758754864,
+      "npv": 0.9330024813895782,
+      "tp": 269,
+      "fp": 1787,
+      "tn": 376,
+      "fn": 27
+     }
+    },
+    "Cardiomegaly": {
+     "roc_auc": 0.7369753153545019,
+     "pr_auc": 0.19034325310554856,
+     "prevalence_test": 0.0650670975446701,
+     "roc_auc_ci95": [
+      0.6539266972518689,
+      0.8149530853517686
+     ],
+     "val_roc_auc": 0.7923624189160912,
+     "test_roc_auc_PA": 0.7791349131781328,
+     "test_roc_auc_AP": 0.7098009757838997,
+     "op_youden": {
+      "threshold": 0.6498167514801025,
+      "sensitivity": 0.64375,
+      "specificity": 0.7076989995650282,
+      "ppv": 0.1329032258064516,
+      "npv": 0.9661520190023754,
+      "tp": 103,
+      "fp": 672,
+      "tn": 1627,
+      "fn": 57
+     },
+     "op_sensitivity": {
+      "threshold": 0.3210941255092621,
+      "sensitivity": 0.95625,
+      "specificity": 0.2301000434971727,
+      "ppv": 0.07956318252730109,
+      "npv": 0.9869402985074627,
+      "tp": 153,
+      "fp": 1770,
+      "tn": 529,
+      "fn": 7
+     }
+    }
+   },
+   "macro_val_auc_findings": 0.7609345894404194,
+   "macro_auc_findings": 0.6733772498562535,
+   "macro_pr_auc_findings": 0.2649103214529227
+  },
+  "frozen": {
+   "per_label": {
+    "Anomalie": {
+     "roc_auc": 0.5713107519879352,
+     "pr_auc": 0.6870801491718187,
+     "prevalence_test": 0.6356242299079895
+    },
+    "Infiltration": {
+     "roc_auc": 0.5953035705477376,
+     "pr_auc": 0.3149559523800015,
+     "prevalence_test": 0.2505083382129669
+    },
+    "Effusion": {
+     "roc_auc": 0.7007585425487507,
+     "pr_auc": 0.3130113321886301,
+     "prevalence_test": 0.16632777452468872
+    },
+    "Atelectasis": {
+     "roc_auc": 0.6282487411128188,
+     "pr_auc": 0.18113498670519773,
+     "prevalence_test": 0.12037413567304611
+    },
+    "Cardiomegaly": {
+     "roc_auc": 0.7391121139625924,
+     "pr_auc": 0.18745946572436933,
+     "prevalence_test": 0.0650670975446701
+    }
+   },
+   "macro_val_auc_findings": null,
+   "macro_auc_findings": 0.6658557420429748,
+   "macro_pr_auc_findings": 0.24914043424954968
+  },
+  "pixels": {
+   "per_label": {
+    "Anomalie": {
+     "roc_auc": 0.5287350904853304,
+     "pr_auc": 0.650604552619255,
+     "prevalence_test": 0.6356242299079895
+    },
+    "Infiltration": {
+     "roc_auc": 0.5785778586578912,
+     "pr_auc": 0.28914082521715895,
+     "prevalence_test": 0.2505083382129669
+    },
+    "Effusion": {
+     "roc_auc": 0.637552626871012,
+     "pr_auc": 0.23027279274185178,
+     "prevalence_test": 0.16632777452468872
+    },
+    "Atelectasis": {
+     "roc_auc": 0.5989101098324399,
+     "pr_auc": 0.18094341602274946,
+     "prevalence_test": 0.12037413567304611
+    },
+    "Cardiomegaly": {
+     "roc_auc": 0.6655339277946933,
+     "pr_auc": 0.13795326683742437,
+     "prevalence_test": 0.0650670975446701
+    }
+   },
+   "macro_val_auc_findings": null,
+   "macro_auc_findings": 0.6201436307890091,
+   "macro_pr_auc_findings": 0.20957757520479614
+  }
+ },
+ "train_seconds": 739,
+ "img_size": 192,
+ "labels": [
+  "Anomalie",
+  "Infiltration",
+  "Effusion",
+  "Atelectasis",
+  "Cardiomegaly"
+ ],
+ "gradcam": {
+  "n_boxes": 58,
+  "all": {
+   "n": 58,
+   "pointing_game": 0.27586206896551724,
+   "energy_in_box": 0.15371662777936856,
+   "box_area": 0.08997002963362069,
+   "per_label": {
+    "Atelectasis": {
+     "n": 24,
+     "pointing_game": 0.0
+    },
+    "Cardiomegaly": {
+     "n": 18,
+     "pointing_game": 0.7222222222222222
+    },
+    "Effusion": {
+     "n": 8,
+     "pointing_game": 0.125
+    },
+    "Infiltration": {
+     "n": 8,
+     "pointing_game": 0.25
+    }
+   }
+  },
+  "test": {
+   "n": 58,
+   "pointing_game": 0.27586206896551724,
+   "energy_in_box": 0.15371662777936856,
+   "box_area": 0.08997002963362069,
+   "per_label": {
+    "Atelectasis": {
+     "n": 24,
+     "pointing_game": 0.0
+    },
+    "Cardiomegaly": {
+     "n": 18,
+     "pointing_game": 0.7222222222222222
+    },
+    "Effusion": {
+     "n": 8,
+     "pointing_game": 0.125
+    },
+    "Infiltration": {
+     "n": 8,
+     "pointing_game": 0.25
+    }
+   }
+  }
+ }
+}

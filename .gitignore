@@ -1,0 +1,10 @@
+data/
+models/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.part
+*.npy
+*.tar.gz
+.ipynb_checkpoints/
+.streamlit/secrets.toml
